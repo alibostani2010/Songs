@@ -1,0 +1,31 @@
+section,phrase_file,time_in_rough_assembly_s,seconds_after_section_start,beats_after_section_start_(117.45bpm),pitch_fix_applied_semitones,phrase_length_s
+Verse 1,verse1_p01.wav,9.28,0.00,0.0,+0.15,7.95
+Verse 1,verse1_p02.wav,17.86,8.58,16.8,-0.15,7.85
+Verse 1,verse1_p03.wav,26.34,17.06,33.4,-0.05,6.56
+Verse 1,verse1_p04.wav,33.00,23.72,46.4,-0.05,3.54
+Verse 1,verse1_p05.wav,36.58,27.30,53.4,-0.15,3.21
+Verse 1,verse1_p06.wav,42.86,33.58,65.7,-0.25,3.18
+Verse 1,verse1_p07a.wav,47.20,37.92,74.2,-0.45,3.34
+Verse 1,verse1_p07b.wav,51.20,41.92,82.1,-0.45,5.70
+Verse 1,verse1_p07c.wav,56.09,46.81,91.6,-0.45,3.06
+Verse 2,verse2_p01.wav,124.04,0.04,0.1,-0.45,6.52
+Verse 2,verse2_p02.wav,133.08,9.08,17.8,-0.45,6.30
+Verse 2,verse2_p03.wav,141.20,17.20,33.7,-0.45,6.44
+Verse 2,verse2_p04.wav,149.32,25.32,49.6,-0.65,6.48
+Verse 2 extension (+8 bars),verse2_p05.wav,157.28,1.10,2.2,-0.65,12.79
+Chorus 1,chorus_p01.wav,59.20,0.40,0.8,-0.85,3.45
+Chorus 1,chorus_p02.wav,63.64,4.84,9.5,-0.85,4.61
+Chorus 1,chorus_p03.wav,69.30,10.50,20.6,-0.85,4.56
+Chorus 1,chorus_p04.wav,75.44,16.64,32.6,-0.95,7.95
+Soft chorus 1,chorus_p01.wav,84.24,0.24,0.5,-0.85,3.45
+Soft chorus 1,chorus_p02.wav,88.68,4.68,9.2,-0.85,4.61
+Soft chorus 1,chorus_p03.wav,94.34,10.34,20.2,-0.85,4.56
+Soft chorus 1,chorus_p04.wav,100.48,16.48,32.3,-0.95,7.95
+Final chorus,chorus_p01.wav,173.58,0.48,0.9,-0.85,3.45
+Final chorus,chorus_p02.wav,178.02,4.92,9.6,-0.85,4.61
+Final chorus,chorus_p03.wav,183.68,10.58,20.7,-0.85,4.56
+Final chorus,chorus_p04.wav,189.82,16.72,32.7,-0.95,7.95
+Soft chorus 2 / outro,chorus_p01.wav,198.62,0.22,0.4,-0.85,3.45
+Soft chorus 2 / outro,chorus_p02.wav,203.06,4.66,9.1,-0.85,4.61
+Soft chorus 2 / outro,chorus_p03.wav,208.72,10.32,20.2,-0.85,4.56
+Soft chorus 2 / outro,chorus_p04.wav,214.86,16.46,32.2,-0.95,7.95
